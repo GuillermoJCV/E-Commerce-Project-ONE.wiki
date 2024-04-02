@@ -9,7 +9,7 @@
 ### Scripts
 **Una vez tengan los recursos necesarios para poder iniciar el proyecto tienen que clonar el código**
 
-* `git clone "repo"` Para clonar el proyecto
+* `git clone https://github.com/GuillermoJCV/E-Commerce-Project-ONE.git` Para clonar el proyecto
 * `npm run dev` o `npm start` (se escribe en la terminal) para iniciar el proyecto
 * Deben ir al navegador y escribir en la url `localhost:5173` que es el puerto que el proyecto estará escuchando
 * Para hacer empaquetar el proyecto `npm run build`
